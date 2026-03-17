@@ -1,0 +1,31 @@
+{
+    "name": "dungeon-crawl",
+    "tree": {
+        "$className": "DataModel",
+        "ReplicatedStorage": {
+            "Shared": {
+                "$path": "darklua_build/shared"
+            },
+            "Packages": {
+                "$path": "roblox_packages"
+            }
+        },
+        "ServerScriptService": {
+            "Server": {
+                "$path": "darklua_build/server"
+            }
+        },
+        "StarterPlayer": {
+            "StarterPlayerScripts": {
+                "Client": {
+                    "$path": "darklua_build/client"
+                }
+            }
+        },
+        "ServerStorage": {
+            "Prefabs": {
+                "$path": "assets/prefabs"
+            }
+        }
+    }
+}

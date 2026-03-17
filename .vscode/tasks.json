@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Rojo Serve",
+            "type": "shell",
+            "command": "rojo serve",
+            "problemMatcher": []
+        },
+        {
+            "label": "Pesde Install",
+            "type": "shell",
+            "command": "pesde install",
+            "problemMatcher": []
+        },
+        {
+            "label": "Lint",
+            "type": "shell",
+            "command": "selene src",
+            "problemMatcher": []
+        },
+        {
+            "label": "Format",
+            "type": "shell",
+            "command": "stylua src",
+            "problemMatcher": []
+        }
+    ]
+}

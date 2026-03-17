@@ -1,0 +1,27 @@
+{
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.rulers": [100],
+    "files.insertFinalNewline": true,
+
+    "[lua]": {
+        "editor.defaultFormatter": "JohnnyMorganz.stylua"
+    },
+
+    "[luau]": {
+        "editor.defaultFormatter": "JohnnyMorganz.stylua"
+    },
+
+    "files.associations": {
+        "*.luau": "luau"
+    },
+
+    "luau-lsp.platform.type": "roblox",
+    "luau-lsp.plugin.enabled": true,
+    
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/*.git": true
+    }
+}

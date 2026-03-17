@@ -1,0 +1,41 @@
+name = "aarondyejr/dungeon_crawl"
+version = "0.1.0"
+authors = ["Aaron Dye Jr"]
+
+[target]
+environment = "roblox"
+
+[indices]
+default = "https://github.com/pesde-pkg/index"
+
+[wally_indices]
+default = "https://github.com/UpliftGames/wally-index"
+
+[scripts]
+roblox_sync_config_generator = ".pesde/scripts/roblox_sync_config_generator.luau"
+sourcemap_generator = ".pesde/scripts/sourcemap_generator.luau"
+
+[dev_dependencies]
+scripts = { name = "pesde/scripts_rojo", version = "^0.2.0", target = "lune" }
+rojo = { name = "pesde/rojo", version = "^7.5.1", target = "lune" }
+
+[engines]
+pesde = "^0.7.0"
+lune = "^0.10.2"
+
+[dependencies]
+sift = { wally = "csqrl/sift", version = "^0.0.11" }
+wire = { wally = "elentium/wire", version = "^0.0.4" }
+jecs = { wally = "ukendio/jecs", version = "^0.11.0" }
+jabby = { wally = "alicesaidhi/jabby", version = "^0.5.1" }
+planck = { wally = "yetanotherclown/planck", version = "^0.2.0" }
+planck-jabby = { wally = "yetanotherclown/planck-jabby", version = "^0.2.0" }
+planck-runservice = { wally = "yetanotherclown/planck-runservice", version = "^0.2.0" }
+replecs = { wally = "pepeeltoro41/replecs", version = "^0.3.1" }
+t = { wally = "osyrisrblx/t", version = "^3.1.1" }
+lyra = { wally = "010devx101/lyra", version = "^0.6.3" }
+
+[overrides]
+"replecs>jecs" = { wally = "ukendio/jecs", version = "^0.11.0" }
+"planck-jabby>jecs" = { wally = "ukendio/jecs", version = "^0.11.0" }
+"planck-runservice>jecs" = { wally = "ukendio/jecs", version = "^0.11.0" }

@@ -1,0 +1,33 @@
+[project]
+name = "dungeon-crawl"
+
+[paths]
+src = "src"
+darklua_build = "darklua_build"
+
+[display]
+file_changes = true
+docs_enabled = false
+logs_enabled = true
+check_updates = true
+
+[aliases]
+packages = "./roblox_packages/"
+shared = "./src/shared/"
+server = "./src/server/"
+client = "./src/client/"
+
+[check.layers]
+client = "src/client/"
+shared = "src/shared/"
+server = "src/server/"
+
+[[check.forbid]]
+from = "client"
+to = "server"
+reason = "Client must never import server modules"
+
+[[check.forbid]]
+from = "server"
+to = "client"
+reason = "Server must not import client-only UI code"

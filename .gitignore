@@ -1,0 +1,30 @@
+# Project place file
+/dungeon-crawl.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+# Rojo / Roblox
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Wally
+luau_packages/
+lune_packages/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Zed local state if needed
+.zed/private*
+
+out/
+darklua_build/
+
+roblox_packages/
